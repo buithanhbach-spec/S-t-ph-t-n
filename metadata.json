@@ -1,0 +1,6 @@
+{
+  "name": "Sút Phạt Đền",
+  "description": "Sút Phạt Đền World Cup Educational Game",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
