@@ -1,6 +1,6 @@
 {
-  "name": "Sút Phạt Đền",
-  "description": "Sút Phạt Đền World Cup Educational Game",
+  "name": "Đoán Giai Điệu - Sound Quiz",
+  "description": "Game Trắc nghiệm Âm thanh & Giai điệu Học tập tương tác cho học sinh",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
